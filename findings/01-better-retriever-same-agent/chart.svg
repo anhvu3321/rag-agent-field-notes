@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 350" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Better ranking did not become more correct answers</title>
+<desc id="d">Right file ranked first: 156 with the original retriever, 164 with the fine-tuned one. Agent opened it: 172 with the original retriever, 175 with the fine-tuned one. Answered correctly: 68 with the original retriever, 67 with the fine-tuned one.</desc>
+<rect width="740" height="350" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#191919">Better ranking did not become more correct answers</text>
+<text x="24" y="56" font-size="13" fill="#666666">Questions out of 235 answerable, same agent, only the retriever changed</text>
+<rect x="24" y="73" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="42" y="84" font-size="13" fill="#191919">Original retriever</text>
+<rect x="184" y="73" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="202" y="84" font-size="13" fill="#191919">Fine-tuned retriever</text>
+<line x1="210.0" y1="108" x2="210.0" y2="306" stroke="#e4e4e4"/>
+<text x="210.0" y="326" font-size="12" text-anchor="middle" fill="#666666">0</text>
+<line x1="322.5" y1="108" x2="322.5" y2="306" stroke="#e4e4e4"/>
+<text x="322.5" y="326" font-size="12" text-anchor="middle" fill="#666666">50</text>
+<line x1="435.0" y1="108" x2="435.0" y2="306" stroke="#e4e4e4"/>
+<text x="435.0" y="326" font-size="12" text-anchor="middle" fill="#666666">100</text>
+<line x1="547.5" y1="108" x2="547.5" y2="306" stroke="#e4e4e4"/>
+<text x="547.5" y="326" font-size="12" text-anchor="middle" fill="#666666">150</text>
+<line x1="660.0" y1="108" x2="660.0" y2="306" stroke="#e4e4e4"/>
+<text x="660.0" y="326" font-size="12" text-anchor="middle" fill="#666666">200</text>
+<text x="196" y="146.0" font-size="14" text-anchor="end" fill="#191919">Right file ranked first</text>
+<path d="M210 122.0H557.0a4 4 0 0 1 4 4V136.0a4 4 0 0 1 -4 4H210Z" fill="#257de0"/>
+<text x="569.0" y="136.0" font-size="13" fill="#191919">156</text>
+<path d="M210 142.0H575.0a4 4 0 0 1 4 4V156.0a4 4 0 0 1 -4 4H210Z" fill="#f47230"/>
+<text x="587.0" y="156.0" font-size="13" fill="#191919">164</text>
+<text x="196" y="212.0" font-size="14" text-anchor="end" fill="#191919">Agent opened it</text>
+<path d="M210 188.0H593.0a4 4 0 0 1 4 4V202.0a4 4 0 0 1 -4 4H210Z" fill="#257de0"/>
+<text x="605.0" y="202.0" font-size="13" fill="#191919">172</text>
+<path d="M210 208.0H599.75a4 4 0 0 1 4 4V222.0a4 4 0 0 1 -4 4H210Z" fill="#f47230"/>
+<text x="611.75" y="222.0" font-size="13" fill="#191919">175</text>
+<text x="196" y="278.0" font-size="14" text-anchor="end" fill="#191919">Answered correctly</text>
+<path d="M210 254.0H359.0a4 4 0 0 1 4 4V268.0a4 4 0 0 1 -4 4H210Z" fill="#257de0"/>
+<text x="371.0" y="268.0" font-size="13" fill="#191919">68</text>
+<path d="M210 274.0H356.75a4 4 0 0 1 4 4V288.0a4 4 0 0 1 -4 4H210Z" fill="#f47230"/>
+<text x="368.75" y="288.0" font-size="13" fill="#191919">67</text>
+</svg>
