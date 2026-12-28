@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 350" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">The metric went up while the evidence went missing</title>
+<desc id="d">A needed file is listed first: 72 with the old search, 84 with the new one. Every needed file is listed: 62 with the old search, 40 with the new one. Agent opened every one: 2 with the old search, 2 with the new one.</desc>
+<rect width="740" height="350" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#191919">The metric went up while the evidence went missing</text>
+<text x="24" y="56" font-size="13" fill="#666666">97 spreadsheet questions that need two or three files, five files listed per search</text>
+<rect x="24" y="73" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="42" y="84" font-size="13" fill="#191919">Old search</text>
+<rect x="144" y="73" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="162" y="84" font-size="13" fill="#191919">New search</text>
+<line x1="250.0" y1="108" x2="250.0" y2="306" stroke="#e4e4e4"/>
+<text x="250.0" y="326" font-size="12" text-anchor="middle" fill="#666666">0</text>
+<line x1="352.5" y1="108" x2="352.5" y2="306" stroke="#e4e4e4"/>
+<text x="352.5" y="326" font-size="12" text-anchor="middle" fill="#666666">25</text>
+<line x1="455.0" y1="108" x2="455.0" y2="306" stroke="#e4e4e4"/>
+<text x="455.0" y="326" font-size="12" text-anchor="middle" fill="#666666">50</text>
+<line x1="557.5" y1="108" x2="557.5" y2="306" stroke="#e4e4e4"/>
+<text x="557.5" y="326" font-size="12" text-anchor="middle" fill="#666666">75</text>
+<line x1="660.0" y1="108" x2="660.0" y2="306" stroke="#e4e4e4"/>
+<text x="660.0" y="326" font-size="12" text-anchor="middle" fill="#666666">100</text>
+<text x="236" y="146.0" font-size="14" text-anchor="end" fill="#191919">A needed file is listed first</text>
+<path d="M250 122.0h291.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H250Z" fill="#257de0"/>
+<text x="553.2" y="136.0" font-size="13" fill="#191919">72</text>
+<path d="M250 142.0h340.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H250Z" fill="#f47230"/>
+<text x="602.4" y="156.0" font-size="13" fill="#191919">84</text>
+<text x="236" y="212.0" font-size="14" text-anchor="end" fill="#191919">Every needed file is listed</text>
+<path d="M250 188.0h250.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H250Z" fill="#257de0"/>
+<text x="512.2" y="202.0" font-size="13" fill="#191919">62</text>
+<path d="M250 208.0h160.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H250Z" fill="#f47230"/>
+<text x="422.0" y="222.0" font-size="13" fill="#191919">40</text>
+<text x="236" y="278.0" font-size="14" text-anchor="end" fill="#191919">Agent opened every one</text>
+<path d="M250 254.0h4.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H250Z" fill="#257de0"/>
+<text x="266.2" y="268.0" font-size="13" fill="#191919">2</text>
+<path d="M250 274.0h4.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H250Z" fill="#f47230"/>
+<text x="266.2" y="288.0" font-size="13" fill="#191919">2</text>
+</svg>

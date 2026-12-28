@@ -7,6 +7,7 @@ Each note has a short write-up, the per-question data and a script that recomput
 | # | Note | In one line |
 |---|---|---|
 | 1 | [A better retriever, the same agent](findings/01-better-retriever-same-agent/) | Fine-tuning the retriever clearly improved ranking. The agent answered no more questions correctly. |
+| 2 | [A better search that lost the second file](findings/02-better-search-missing-files/) | The ranking metric went up on questions that need several files. The complete set of files was found less often. |
 
 ## The agent
 
