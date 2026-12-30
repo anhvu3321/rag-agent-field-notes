@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 350" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">More correct answers, and many more wrong ones</title>
+<desc id="d">Correct: 84 for the agent alone, 107 when the whole table is shown. Wrong: 180 for the agent alone, 261 when the whole table is shown. Gave up: 282 for the agent alone, 178 when the whole table is shown.</desc>
+<rect width="740" height="350" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#191919">More correct answers, and many more wrong ones</text>
+<text x="24" y="56" font-size="13" fill="#666666">546 questions about CSV tables, source file available</text>
+<rect x="24" y="73" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="42" y="84" font-size="13" fill="#191919">Agent alone</text>
+<rect x="144" y="73" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="162" y="84" font-size="13" fill="#191919">Whole table shown</text>
+<line x1="150.0" y1="108" x2="150.0" y2="306" stroke="#e4e4e4"/>
+<text x="150.0" y="326" font-size="12" text-anchor="middle" fill="#666666">0</text>
+<line x1="320.0" y1="108" x2="320.0" y2="306" stroke="#e4e4e4"/>
+<text x="320.0" y="326" font-size="12" text-anchor="middle" fill="#666666">100</text>
+<line x1="490.0" y1="108" x2="490.0" y2="306" stroke="#e4e4e4"/>
+<text x="490.0" y="326" font-size="12" text-anchor="middle" fill="#666666">200</text>
+<line x1="660.0" y1="108" x2="660.0" y2="306" stroke="#e4e4e4"/>
+<text x="660.0" y="326" font-size="12" text-anchor="middle" fill="#666666">300</text>
+<text x="136" y="146.0" font-size="14" text-anchor="end" fill="#191919">Correct</text>
+<path d="M150 122.0h138.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H150Z" fill="#257de0"/>
+<text x="300.8" y="136.0" font-size="13" fill="#191919">84</text>
+<path d="M150 142.0h177.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H150Z" fill="#f47230"/>
+<text x="339.9" y="156.0" font-size="13" fill="#191919">107</text>
+<text x="136" y="212.0" font-size="14" text-anchor="end" fill="#191919">Wrong</text>
+<path d="M150 188.0h302.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H150Z" fill="#257de0"/>
+<text x="464.0" y="202.0" font-size="13" fill="#191919">180</text>
+<path d="M150 208.0h439.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H150Z" fill="#f47230"/>
+<text x="601.7" y="222.0" font-size="13" fill="#191919">261</text>
+<text x="136" y="278.0" font-size="14" text-anchor="end" fill="#191919">Gave up</text>
+<path d="M150 254.0h475.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H150Z" fill="#257de0"/>
+<text x="637.4" y="268.0" font-size="13" fill="#191919">282</text>
+<path d="M150 274.0h298.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H150Z" fill="#f47230"/>
+<text x="460.6" y="288.0" font-size="13" fill="#191919">178</text>
+</svg>
