@@ -9,6 +9,7 @@ Each note has a short write-up, the per-question data and a script that recomput
 | 1 | [A better retriever, the same agent](findings/01-better-retriever-same-agent/) | Fine-tuning the retriever clearly improved ranking. The agent answered no more questions correctly. |
 | 2 | [A better search that lost the second file](findings/02-better-search-missing-files/) | The ranking metric went up on questions that need several files. The complete set of files was found less often. |
 | 3 | [Showing the whole table made the agent guess more](findings/03-whole-table-more-guesses/) | Reading every row gave 23 more correct answers and 81 more wrong ones. |
+| 4 | [SQL helped on tables, a formula did not on PDFs](findings/04-sql-for-tables-formula-for-pdfs/) | Letting the model write the computation and code run it gave 35 more correct answers on tables and 32 fewer on PDFs. |
 
 ## The agent
 

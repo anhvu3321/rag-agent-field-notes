@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 284" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Letting code compute helped on tables, not on PDFs</title>
+<desc id="d">CSV tables, SQL, 476 questions: 60 correct for the agent alone, 95 with the new step. PDFs, formula, 504 questions: 189 correct for the agent alone, 157 with the new step.</desc>
+<rect width="740" height="284" fill="#ffffff"/>
+<text x="24" y="34" font-size="18" font-weight="600" fill="#191919">Letting code compute helped on tables, not on PDFs</text>
+<text x="24" y="56" font-size="13" fill="#666666">Correct answers, % of questions. The two sets differ, so compare bars within a pair only</text>
+<rect x="24" y="73" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="42" y="84" font-size="13" fill="#191919">Agent alone</text>
+<rect x="144" y="73" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="162" y="84" font-size="13" fill="#191919">Model writes, code computes</text>
+<line x1="230.0" y1="108" x2="230.0" y2="240" stroke="#e4e4e4"/>
+<text x="230.0" y="260" font-size="12" text-anchor="middle" fill="#666666">0%</text>
+<line x1="314.0" y1="108" x2="314.0" y2="240" stroke="#e4e4e4"/>
+<text x="314.0" y="260" font-size="12" text-anchor="middle" fill="#666666">10%</text>
+<line x1="398.0" y1="108" x2="398.0" y2="240" stroke="#e4e4e4"/>
+<text x="398.0" y="260" font-size="12" text-anchor="middle" fill="#666666">20%</text>
+<line x1="482.0" y1="108" x2="482.0" y2="240" stroke="#e4e4e4"/>
+<text x="482.0" y="260" font-size="12" text-anchor="middle" fill="#666666">30%</text>
+<line x1="566.0" y1="108" x2="566.0" y2="240" stroke="#e4e4e4"/>
+<text x="566.0" y="260" font-size="12" text-anchor="middle" fill="#666666">40%</text>
+<line x1="650.0" y1="108" x2="650.0" y2="240" stroke="#e4e4e4"/>
+<text x="650.0" y="260" font-size="12" text-anchor="middle" fill="#666666">50%</text>
+<text x="216" y="146.0" font-size="14" text-anchor="end" fill="#191919">CSV tables, SQL</text>
+<path d="M230 122.0h101.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H230Z" fill="#257de0"/>
+<text x="343.9" y="136.0" font-size="13" fill="#191919">60 of 476</text>
+<path d="M230 142.0h163.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H230Z" fill="#f47230"/>
+<text x="405.6" y="156.0" font-size="13" fill="#191919">95 of 476</text>
+<text x="216" y="212.0" font-size="14" text-anchor="end" fill="#191919">PDFs, formula</text>
+<path d="M230 188.0h311.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H230Z" fill="#257de0"/>
+<text x="553.0" y="202.0" font-size="13" fill="#191919">189 of 504</text>
+<path d="M230 208.0h257.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H230Z" fill="#f47230"/>
+<text x="499.7" y="222.0" font-size="13" fill="#191919">157 of 504</text>
+</svg>
